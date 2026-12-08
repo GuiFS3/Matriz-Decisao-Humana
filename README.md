@@ -1,4 +1,3 @@
-# Matriz-Decisao-Humana
 # Matriz da Decisão Humana · Human Decision Matrix
 
 **🇧🇷 [Português](#português) · 🇬🇧 [English](#english)**
